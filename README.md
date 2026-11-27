@@ -1,6 +1,8 @@
-# ▌TollWire
+<div align="center">
 
-### Rules checked **before** your AI coding agent acts.
+<img src="./hero.svg" width="820" alt="TollWire — rules checked before your AI coding agent acts" />
+
+<br/><br/>
 
 [![guardrail](https://img.shields.io/npm/v/@tollwire/guardrail-plugin?style=for-the-badge&color=0ea5e9&label=guardrail)](https://www.npmjs.com/package/@tollwire/guardrail-plugin)
 [![evidence](https://img.shields.io/npm/v/@tollwire/evidence-mcp?style=for-the-badge&color=e6a700&label=evidence-mcp)](https://www.npmjs.com/package/@tollwire/evidence-mcp)
