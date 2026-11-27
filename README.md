@@ -1,7 +1,3 @@
-# .github
-TollWire organization profile &amp; community health files
-<div align="center">
-
 # ▌TollWire
 
 ### Rules checked **before** your AI coding agent acts.
