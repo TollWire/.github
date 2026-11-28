@@ -14,7 +14,7 @@
 
 </div>
 
-A **policy guardrail for AI coding agents**: a `PreToolUse` hook checks file writes, shell commands and new dependencies **before** they run, blocks recognized violations, and records every decision in a hash-chained log. Runs locally, no network. **Defense in depth — not a sandbox.**
+A **policy guardrail for AI coding agents**: a `PreToolUse` hook checks file writes, shell commands and new dependencies **before** they run, blocks recognized violations, and records every decision in a hash-chained log. Runs locally, no network. **Defense in depth — the guardrail is a hook, not a sandbox.**
 
 ```mermaid
 flowchart LR
