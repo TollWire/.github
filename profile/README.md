@@ -30,9 +30,9 @@ flowchart LR
 
 | Check | Behaviour |
 |---|---|
-| **Protected paths** | Writes to config, policies, CI, git hooks, agent setup — and anything outside the project — are blocked. Symlink detours accounted for. |
-| **Dangerous commands** | Shell commands matched against your rules before they run (force pushes, `sudo`, …). Known bypasses accounted for. |
-| **Dependencies** | New packages checked against an allowlist. Default ships empty → installs blocked until you approve. |
+| **Protected paths** | Writes to config, policies, CI, git hooks, agent setup — and anything outside the project — are blocked. |
+| **Dangerous commands** | Shell commands matched against your rules before they run (force pushes, `sudo`, …). |
+| **Dependencies** | New packages are blocked until you approve them. |
 | **Fail-closed** | If the hook can't run for a checked tool, the call is **blocked**, not allowed. |
 
 </details>
